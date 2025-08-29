@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saren Real Estate — Find Your Dream Home with Saren</title>
+  <meta name="description" content="Saren Real Estate — AI-powered property search in Kenya. Find houses, apartments, and plots with trusted agents, affordable prices and an easy process." />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body class="dark">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="logo-dot"></span>
+        <span class="brand-name">Saren</span>
+        <span class="tagline">Real Estate</span>
+      </a>
+
+      <nav id="nav" class="nav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Your Dream Home Awaits</h1>
+          <p class="lead">Find Your Dream Home with Saren — AI-powered property search across Kenya with trusted agents and transparent pricing.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="properties.html">Browse Properties</a>
+            <a class="btn ghost" href="#mortgage">Mortgage Calculator</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1560185127-6b0a7f8b43f6?w=1200&q=80&auto=format&fit=crop" alt="Modern home exterior" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="section container" id="featured">
+      <h2>Featured Properties</h2>
+      <div class="properties-grid" id="featuredGrid">
+        <!-- Six sample cards (data also in scripts.js) -->
+        <!-- Card example (JS will also inject/filter on Properties page) -->
+      </div>
+      <div class="center">
+        <a class="btn outline" href="properties.html">View All Properties</a>
+      </div>
+    </section>
+
+    <!-- MORTGAGE CALCULATOR -->
+    <section class="section container" id="mortgage">
+      <h2>Mortgage Calculator</h2>
+      <div class="mortgage">
+        <div class="mortgage-inputs">
+          <label>Property Price (KES)
+            <input id="mc-price" type="number" value="5000000" min="0" />
+          </label>
+          <label>Down Payment (%) 
+            <input id="mc-down" type="number" value="10" min="0" max="100" />
+          </label>
+          <label>Loan Term (years)
+            <input id="mc-years" type="number" value="20" min="1" />
+          </label>
+          <label>Interest Rate (annual %)
+            <input id="mc-rate" type="number" value="12" step="0.01" min="0" />
+          </label>
+          <button id="mc-calc" class="btn primary">Calculate</button>
+        </div>
+        <div class="mortgage-results" aria-live="polite">
+          <p>Monthly Payment: <strong id="mc-month">KES 0</strong></p>
+          <p>Total Payment: <strong id="mc-total">KES 0</strong></p>
+          <p>Total Interest: <strong id="mc-interest">KES 0</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE SAREN -->
+    <section class="section dark-section">
+      <div class="container why-grid">
+        <div class="why-card">
+          <h3>Trusted Agents</h3>
+          <p>Vetted local agents who understand the Kenyan market and work for your best interest.</p>
+        </div>
+        <div class="why-card">
+          <h3>Affordable Prices</h3>
+          <p>Competitive listings and transparent pricing so you never overpay.</p>
+        </div>
+        <div class="why-card">
+          <h3>Easy Process</h3>
+          <p>AI tools and step-by-step support to guide you from search to closing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section container" id="testimonials">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial">
+          <p>"Saren made finding my apartment effortless. The agents were professional and helpful." — Amina K.</p>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Transparent pricing and quick responses. Highly recommend Saren!" — John M.</p>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"The AI recommendations matched my budget perfectly." — Grace W.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="section contact-cta">
+      <div class="container contact-cta-inner">
+        <div>
+          <h2>Ready to find your home?</h2>
+          <p>Our team is ready to help. Get personalised property matches today.</p>
+        </div>
+        <div>
+          <a class="btn primary" href="contact.html">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Saren Real Estate — All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html" target="_blank" rel="noopener">Privacy</a>
+        <a href="terms.html" target="_blank" rel="noopener">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

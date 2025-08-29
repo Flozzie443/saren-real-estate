@@ -1,0 +1,110 @@
+/* Basic reset & variables */
+:root{
+  --bg:#000;
+  --surface:#0b0b0b;
+  --muted:#9aa7b2;
+  --white:#fff;
+  --blue:#1678ff; /* accent */
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px;
+  --container:1100px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body.dark{
+  background:linear-gradient(180deg,var(--bg),#050505);
+  color:var(--white);
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:24px;
+}
+
+/* Header */
+.site-header{background:transparent; position:sticky; top:0; z-index:40; backdrop-filter: blur(6px)}
+.header-inner{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white)}
+.logo-dot{width:12px;height:12px;background:var(--blue);border-radius:50%;box-shadow:0 0 12px rgba(22,120,255,0.25)}
+.brand-name{font-weight:700;font-size:18px}
+.tagline{font-size:12px;opacity:0.8}
+
+/* Nav */
+.nav{display:flex;gap:16px}
+.nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+.nav a:hover, .nav a.active{color:var(--white);background:var(--glass);}
+
+/* Mobile menu */
+.menu-toggle{display:none;background:none;border:0;color:var(--white);font-size:20px}
+
+/* Hero */
+.hero{padding:48px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.hero-content h1{font-size:36px;margin:0 0 12px}
+.hero-content .lead{color:var(--muted);margin-bottom:18px}
+.hero-ctas .btn{margin-right:10px}
+.hero-image img{width:100%;border-radius:12px;object-fit:cover;box-shadow:0 20px 40px rgba(0,0,0,0.6)}
+
+/* Buttons */
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;border:1px solid transparent;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--blue),#2aa0ff);color:var(--white)}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white)}
+.btn.ghost{background:transparent;color:var(--muted)}
+.btn.whatsapp{background:#25D366;color:#000;border-radius:10px}
+
+/* Sections */
+.section{padding:40px 0}
+.section h2{margin-top:0}
+.properties-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.properties-grid .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:12px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+.card .price{font-weight:700;color:var(--blue)}
+.card .meta{color:var(--muted);font-size:13px;margin-bottom:6px}
+
+/* Mortgage */
+.mortgage{display:flex;gap:20px;align-items:flex-start}
+.mortgage-inputs{display:flex;flex-direction:column;gap:10px;min-width:260px}
+.mortgage-inputs label{display:block}
+.mortgage-inputs input, .mortgage-inputs select, textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);background:transparent;color:var(--white)}
+.mortgage-results p{margin:6px 0;font-size:16px}
+
+/* Why grid & testimonials */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card{background:var(--glass);padding:18px;border-radius:12px}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.testimonial{background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;color:var(--muted)}
+
+/* Contact CTA & footer */
+.contact-cta{background:linear-gradient(180deg,rgba(22,120,255,0.06),transparent);padding:36px}
+.contact-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;margin-top:30px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted)}
+
+/* Forms & contact page layout */
+.contact-form{display:grid;grid-template-columns:1fr 320px;gap:20px}
+.contact-form label{display:block}
+.contact-side{background:var(--glass);padding:16px;border-radius:12px}
+.map-responsive iframe{border-radius:8px}
+
+/* Responsive */
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .properties-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .contact-form{grid-template-columns:1fr}
+  .menu-toggle{display:block}
+  .nav{display:none}
+}
+
+@media (max-width:600px){
+  .properties-grid{grid-template-columns:1fr}
+  .hero-content h1{font-size:28px}
+  .container{padding:16px}
+}
